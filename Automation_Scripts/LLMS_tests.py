@@ -1,3 +1,5 @@
+#Code used for generating tests
+
 from openai import OpenAI
 import json
 import os
@@ -7,7 +9,7 @@ from datetime import datetime
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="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"
+    api_key="API_KEY"
 )
 
 

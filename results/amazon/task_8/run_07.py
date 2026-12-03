@@ -30,4 +30,4 @@ def slugify_manual(text, separator='-', lowercase=True, ignore=None, truncate=No
     if not all(c.isalnum() or c == separator for c in slug):
         return None
     return slug
-print(slugify_manual("!!!", ignore="!"))
+

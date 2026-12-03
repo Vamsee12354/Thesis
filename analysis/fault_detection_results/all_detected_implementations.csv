@@ -1,0 +1,178 @@
+Task,Implementation source,Implementation run,Detected by,Only by,Source workbook,Included interface fault,DeepSeek detected,DeepSeek max implementation errors,DeepSeek max test errors,Gemma detected,Gemma max implementation errors,Gemma max test errors,Mistral detected,Mistral max implementation errors,Mistral max test errors,OpenAI detected,OpenAI max implementation errors,OpenAI max test errors,Amazon detected,Amazon max implementation errors,Amazon max test errors,Manual detected,Manual max implementation errors,Manual max test errors
+1,amazon,1,"gemma, mistral, openai, amazon, manual",,Task1_Error_Counts_and_Categories.xlsx,False,0,0,6,1,3,0,1,3,0,1,4,0,1,1,0,1,1,0
+1,amazon,2,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,1,0,0,7,1,3,0,1,4,0,0,0,0,1,1,0
+1,amazon,3,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,1,0,0,7,1,3,0,1,4,0,0,0,0,1,1,0
+1,amazon,4,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,1,0,0,7,1,3,0,1,3,1,0,0,0,1,1,0
+1,amazon,5,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,0,0,0,7,1,3,0,1,3,0,0,0,0,1,1,0
+1,amazon,6,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,0,0,0,7,1,3,0,1,3,0,0,0,0,1,1,0
+1,amazon,7,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,0,0,0,7,1,3,0,1,3,0,0,0,0,1,1,0
+1,amazon,8,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,2,0,0,7,1,3,0,1,3,0,0,0,0,1,1,0
+1,amazon,9,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,2,0,0,6,1,3,0,1,4,0,0,0,0,1,1,0
+1,amazon,10,"deepseek, mistral, openai, manual",,Task1_Error_Counts_and_Categories.xlsx,False,1,3,1,0,0,6,1,3,0,1,2,1,0,0,0,1,1,0
+1,gemma,2,openai,openai,Task1_Error_Counts_and_Categories.xlsx,False,0,0,1,0,0,7,0,0,0,1,1,0,0,0,0,0,0,0
+1,gemma,3,openai,openai,Task1_Error_Counts_and_Categories.xlsx,False,0,0,1,0,0,7,0,0,0,1,1,0,0,0,0,0,0,0
+1,manual,reused manual,openai,openai,Task1_Error_Counts_and_Categories.xlsx,False,0,0,6,0,0,7,0,0,0,1,1,1,0,0,0,0,0,0
+2,amazon,1,"gemma, openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,0,0,0,1,1,0,0,0,0,1,3,0
+2,amazon,2,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+2,amazon,3,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,1,2,0,0,0,0,1,3,0
+2,amazon,4,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,amazon,5,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,1,2,0,0,0,0,1,3,0
+2,amazon,6,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,amazon,7,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,1,0,0,1,0,0,1,1,2,0,0,0,0,1,3,0
+2,amazon,8,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,3,0
+2,amazon,9,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,3,0
+2,amazon,10,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,1,2,0,0,0,0,1,3,0
+2,deepseek,1,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0
+2,deepseek,2,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+2,deepseek,3,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,4,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,5,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,6,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,7,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,9,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,deepseek,10,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,manual,reused manual,"gemma, openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,1,1,1,1,0,0,1,1,2,0,0,0,0,1,3,0
+2,mistral,1,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0
+2,mistral,2,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+2,mistral,3,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,mistral,5,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,mistral,6,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,mistral,7,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+2,mistral,8,"openai, manual",,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0
+2,mistral,9,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,mistral,10,manual,manual,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+2,openai,1,openai,openai,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2,openai,8,openai,openai,Task2_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+3,manual,reused manual,"deepseek, gemma, mistral, openai, amazon",,Task3_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,1,1,1,3,1,1,2,0,0,0,1
+3,mistral,1,"deepseek, gemma, mistral, openai, amazon, manual",,Task3_Error_Counts_and_Categories.xlsx,False,1,9,0,1,8,0,1,10,0,1,9,0,1,5,0,1,9,0
+3,mistral,2,"deepseek, gemma, mistral, openai, amazon, manual",,Task3_Error_Counts_and_Categories.xlsx,False,1,8,0,1,9,0,1,12,0,1,10,0,1,5,0,1,9,0
+3,mistral,6,openai,openai,Task3_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,2,1,1,1,0,0,0,0,0,1
+3,mistral,7,amazon,amazon,Task3_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1
+4,amazon,1,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,1,1,0,0,0,0
+4,amazon,4,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,amazon,5,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,amazon,6,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,amazon,7,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,amazon,8,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,0,0,0
+4,amazon,9,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,amazon,10,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,2,1,1,0,1,1,0,0,0,0
+4,mistral,3,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,2,0,1,1,0,1,2,2,1,2,0,1,1,1,0,0,0
+4,mistral,4,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,0,1,2,2,1,2,0,1,1,0,0,0,0
+4,mistral,5,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,2,2,1,2,0,1,1,0,0,0,0
+4,mistral,7,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,0,1,2,2,1,2,0,1,1,0,0,0,0
+4,mistral,8,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,3,0,1,2,0,1,1,0,0,0,0
+4,mistral,9,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,4,0,1,2,0,1,2,2,1,2,0,1,1,0,0,0,0
+4,mistral,10,"deepseek, gemma, mistral, openai, amazon",,Task4_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,2,2,1,2,0,1,1,0,0,0,0
+5,amazon,1,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,0,0,0,1,1,0
+5,amazon,2,"gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,1,1,1,0,1,3,1,1,2,0,0,0,0,1,1,0
+5,amazon,3,"deepseek, gemma, mistral, openai, amazon, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,3,0,1,1,0,1,2,1,1,2,0,1,6,2,1,1,0
+5,amazon,4,"deepseek, gemma, mistral, openai, amazon, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,3,0,1,1,0,1,3,1,1,2,0,1,7,0,1,1,0
+5,amazon,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,0,1,3,1,1,2,0,1,8,1,1,1,0
+5,amazon,6,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,0,1,3,1,1,2,0,0,0,0,1,1,0
+5,amazon,7,"deepseek, gemma, mistral, openai, amazon, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,3,1,1,2,0,1,1,3,1,1,0
+5,amazon,8,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,3,1,1,2,0,0,0,3,1,1,0
+5,amazon,9,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,3,1,1,2,0,0,0,0,1,1,0
+5,amazon,10,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,0,1,1,0,1,3,1,1,2,0,0,0,0,1,1,0
+5,deepseek,1,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+5,deepseek,2,"gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0
+5,deepseek,3,"deepseek, gemma",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,0,0,1,0,0,0,0,0,7,0,0,0
+5,deepseek,4,"gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0
+5,deepseek,5,"deepseek, gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,0,0,0,0,0,6,0,0,0
+5,deepseek,6,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+5,deepseek,7,"deepseek, gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,0,0,0,0,0,3,0,0,0
+5,deepseek,8,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,1,0,0,0,3,0,0,0
+5,deepseek,9,"gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+5,deepseek,10,"gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,1,2,1,1,1,0,0,0,0,0,0,0
+5,manual,reused manual,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,1,1,1,0,1,2,1,1,1,0,0,0,7,0,0,0
+5,mistral,1,manual,manual,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0
+5,mistral,2,"gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,1,1,2,0,1,2,1,1,2,0,0,0,0,1,1,0
+5,mistral,3,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,2,0,0,0,7,1,1,0
+5,mistral,4,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,1,0,0,0,0,1,1,0
+5,mistral,5,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,2,0,0,0,6,1,1,0
+5,mistral,6,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,2,0,1,1,0,1,2,1,1,2,0,0,0,0,1,1,0
+5,mistral,7,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,2,0,0,0,3,1,1,0
+5,mistral,8,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,2,0,0,0,3,1,1,0
+5,mistral,9,"deepseek, gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,2,1,1,2,0,0,0,0,1,1,0
+5,mistral,10,"gemma, mistral, openai, manual",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,2,0,1,2,1,1,2,0,0,0,0,1,1,0
+5,openai,1,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+5,openai,2,"gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,1,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0
+5,openai,3,"deepseek, gemma",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,0,0,1,0,0,0,0,0,7,0,0,0
+5,openai,4,"gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,0
+5,openai,5,"deepseek, gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,0,0,0,0,0,6,0,0,0
+5,openai,6,"deepseek, gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+5,openai,7,"deepseek, gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,0,0,0,0,0,3,0,0,0
+5,openai,8,"deepseek, gemma, mistral",,Task5_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,0,1,1,1,0,0,0,0,0,3,0,0,0
+5,openai,9,"gemma, mistral, openai",,Task5_Error_Counts_and_Categories.xlsx,False,0,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0,0
+6,amazon,1,"deepseek, mistral, openai, amazon",,Task6_Error_Counts_and_Categories.xlsx,False,1,2,2,0,0,1,1,1,0,1,1,1,1,5,3,0,0,4
+6,amazon,2,"deepseek, gemma, mistral, openai, amazon",,Task6_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,1,1,2,2,1,1,1,1,1,3,0,0,4
+6,amazon,3,"deepseek, gemma, mistral, openai, amazon",,Task6_Error_Counts_and_Categories.xlsx,False,1,2,1,1,1,1,1,1,1,1,1,0,1,3,3,0,0,4
+6,amazon,4,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,amazon,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,amazon,6,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,amazon,7,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,amazon,8,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,amazon,9,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+6,deepseek,7,amazon,amazon,Task6_Error_Counts_and_Categories.xlsx,False,0,0,14,0,0,1,0,0,3,0,0,1,1,1,6,0,0,4
+6,gemma,4,"deepseek, gemma, mistral, openai, amazon, manual",,Task6_Error_Counts_and_Categories.xlsx,False,1,11,0,1,9,0,1,11,0,1,9,0,1,7,0,1,13,1
+6,manual,reused manual,"deepseek, gemma, mistral, openai, amazon",,Task6_Error_Counts_and_Categories.xlsx,False,1,10,14,1,2,1,1,4,4,1,3,1,1,3,8,0,0,0
+7,mistral,1,manual,manual,Task7_Error_Counts_and_Categories.xlsx,False,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1,1,1
+8,amazon,1,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,18,0,1,8,0,1,13,2,1,13,0,1,9,1,1,16,1
+8,amazon,2,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,10,1,1,10,0,1,11,2,1,15,0,0,0,1,1,16,1
+8,amazon,3,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,14,0,1,8,0,1,20,0,1,14,0,1,11,0,1,16,1
+8,amazon,4,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,8,0,1,6,0,1,10,4,1,9,1,0,0,1,1,4,2
+8,amazon,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,8,0,1,5,0,1,11,3,1,11,2,1,7,3,1,4,2
+8,amazon,6,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,6,1,1,6,0,1,9,5,1,10,1,1,5,1,1,4,2
+8,amazon,7,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,14,3,1,8,0,1,14,1,1,13,0,1,10,1,1,16,1
+8,amazon,8,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,16,0,1,9,0,1,11,1,1,14,0,1,10,1,1,16,1
+8,amazon,9,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,19,0,1,9,0,1,12,1,1,14,0,0,0,1,1,16,0
+8,amazon,10,"gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,0,0,1,1,7,0,1,9,2,1,13,1,1,8,3,1,15,3
+8,deepseek,1,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,1,1,4,0,1,4,6,1,6,0,1,2,1,1,1,3
+8,deepseek,2,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,2,1,1,2,0,1,2,5,1,4,1,0,0,1,0,0,3
+8,deepseek,3,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,3,0,1,6,2,1,4,0,1,2,0,0,0,3
+8,deepseek,4,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,3,0,1,3,4,1,2,1,0,0,1,0,0,3
+8,deepseek,5,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,3,1,1,4,4,1,5,2,1,2,3,0,0,3
+8,deepseek,6,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,1,1,3,0,1,2,5,1,6,1,1,2,1,1,2,2
+8,deepseek,7,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,3,1,3,0,1,5,4,1,5,1,1,2,3,0,0,3
+8,deepseek,8,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,0,1,2,5,1,4,0,1,2,3,0,0,3
+8,deepseek,9,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,2,1,2,5,1,4,0,0,0,1,0,0,2
+8,deepseek,10,"gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,0,0,1,1,4,0,1,3,4,1,4,0,1,2,3,0,0,3
+8,gemma,1,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,1,1,3,0,1,4,3,1,6,0,1,3,1,0,0,1
+8,gemma,2,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,3,0,1,4,4,1,5,0,0,0,1,1,2,2
+8,gemma,3,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,4,0,1,7,2,1,5,0,1,3,0,1,1,3
+8,gemma,4,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,4,0,1,5,2,1,3,0,0,0,1,1,1,2
+8,gemma,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,7,0,1,3,0,1,3,3,1,5,1,1,2,3,1,1,2
+8,gemma,7,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,3,1,2,0,1,4,3,1,4,0,1,2,3,0,0,2
+8,gemma,8,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,2,0,1,3,4,1,4,0,1,2,3,0,0,2
+8,gemma,9,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,2,1,3,5,1,6,0,0,0,1,1,1,2
+8,gemma,10,"gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,0,0,1,1,4,0,1,4,4,1,4,0,1,2,3,1,1,3
+8,manual,reused manual,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,6,2,1,4,2,1,8,6,1,6,1,1,3,3,1,2,1
+8,mistral,1,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,7,1,1,6,0,1,6,3,1,8,0,1,3,1,1,3,2
+8,mistral,2,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,2,0,1,3,4,1,4,0,0,0,1,1,1,2
+8,mistral,3,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,18,0,1,8,0,1,19,2,1,12,1,1,9,0,1,9,3
+8,mistral,4,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,7,0,1,5,0,1,8,3,1,7,1,0,0,1,1,4,2
+8,mistral,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,8,0,1,4,0,1,11,3,1,8,2,1,2,3,1,4,2
+8,mistral,6,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,6,1,1,4,0,1,4,4,1,7,1,1,3,1,1,3,2
+8,mistral,7,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,6,2,1,5,0,1,8,3,1,7,1,1,3,3,1,4,2
+8,mistral,8,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,12,1,1,8,0,1,8,3,1,11,1,1,7,2,1,10,3
+8,mistral,9,"deepseek, gemma, mistral, openai, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,3,2,1,4,6,1,7,0,0,0,1,1,2,2
+8,mistral,10,"gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,0,0,1,1,4,0,1,4,3,1,7,1,1,2,3,1,3,2
+8,openai,1,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,2,1,1,3,0,1,2,4,1,5,0,1,2,1,0,0,2
+8,openai,2,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,2,0,1,3,4,1,4,0,0,0,1,0,0,2
+8,openai,3,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,4,0,1,7,2,1,6,0,1,3,0,1,1,2
+8,openai,4,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,0,1,3,0,1,3,2,1,2,0,0,0,1,0,0,2
+8,openai,5,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,4,0,1,3,0,1,5,4,1,5,1,1,2,3,1,1,2
+8,openai,6,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,10,0,1,7,0,1,7,4,1,8,1,1,7,1,1,8,3
+8,openai,7,"deepseek, gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,1,3,2,1,2,0,1,3,3,1,3,0,1,2,3,0,0,2
+8,openai,8,"deepseek, gemma, mistral, openai, amazon, manual",,Task8_Error_Counts_and_Categories.xlsx,False,1,5,0,1,4,0,1,4,4,1,5,0,1,2,3,1,1,2
+8,openai,9,"deepseek, gemma, mistral, openai",,Task8_Error_Counts_and_Categories.xlsx,False,1,2,0,1,2,2,1,2,5,1,4,0,0,0,1,0,0,2
+8,openai,10,"gemma, mistral, openai, amazon",,Task8_Error_Counts_and_Categories.xlsx,False,0,0,1,1,5,0,1,4,4,1,4,0,1,2,3,0,0,2
+9,amazon,1,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,1,1,2,0,1,1,2,1,2,1,0,0,1,1,3,1
+9,amazon,2,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,1,1,1,0,1,2,1,1,2,1,0,0,1,1,3,1
+9,amazon,3,"deepseek, gemma, mistral, openai, amazon",,Task9_Error_Counts_and_Categories.xlsx,False,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,0,1
+9,amazon,4,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,2,1,1,0,1,2,1,1,1,1,0,0,1,1,3,2
+9,amazon,5,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,1,1,1,0,1,2,1,1,1,1,0,0,1,1,3,2
+9,amazon,6,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,2,1,1,0,1,1,1,1,1,1,0,0,1,1,3,2
+9,amazon,8,"deepseek, gemma, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,1,1,2,0,0,0,1,1,2,1,0,0,1,1,3,2
+9,amazon,9,"deepseek, gemma, mistral, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,2,1,1,1,0,1,1,2,1,2,1,0,0,1,1,3,1
+9,deepseek,4,"deepseek, gemma, mistral, openai, amazon, manual",,Task9_Error_Counts_and_Categories.xlsx,True,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0,1,1,0
+9,mistral,7,"deepseek, gemma, openai, manual",,Task9_Error_Counts_and_Categories.xlsx,False,1,1,0,1,1,1,0,0,1,1,2,1,0,0,1,1,3,1

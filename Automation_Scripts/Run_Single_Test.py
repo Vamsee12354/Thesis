@@ -1,3 +1,7 @@
+#This script is used to execute an individual implementation against a selected test suite during root cause analysis.
+# The task number, implementation source, test suite source, and their respective run numbers can be specified manually.
+# It helps reproduce individual failures without executing  the entire comparison matrix.
+# Both manually written and LLM-generated artifacts are supported.
 import os
 import shutil
 import subprocess
@@ -5,11 +9,11 @@ import sys
 
 task_number = "8"
 # manual, gemma, deepseek, mistral, openai, amazon
-test_llm = "deepseek"
+test_llm = "openai"
 # manual, gemma, deepseek, mistral, openai, amazon
-impl_llm = "deepseek"
-test_run = 10
-impl_run = 10
+impl_llm = "amazon"
+test_run = 7
+impl_run = 7
 
 
 manual_task_folders = {
